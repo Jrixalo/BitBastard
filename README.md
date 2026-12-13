@@ -1,57 +1,51 @@
-# BitBastard
+![BitBastard — Local-first AI coding harness. Your models. Your workflow. Your control.](docs/brand/readme/bitbastard.svg)
 
-**A local-first AI coding harness for developers who want to choose their model and control what it can change.**
+[Workflow](#workflow) · [Model support](#model-support) · [Privacy](#privacy) · [Roadmap](#roadmap)
 
-[Workflow](#how-it-will-work) · [Model support](#model-support) · [Privacy](#privacy-and-permissions) · [Release status](#release-status)
+## Keep your place as you code
 
-> [!NOTE]
-> **In development** · The first production release is still ahead. The command-line tools work today. The full coding workflow below is the release target.
+BitBastard connects your terminal to a coding model running on your machine. Give a session a goal, explore a different approach in a separate branch, then pick up the original conversation where you left it.
 
-## How it will work
+> **Developer preview** · Live prompts work with Ollama. File editing, project search and command execution are still in development.
 
-Imagine fixing a bug that sends a customer two receipts when a request times out. You want the agent to find the cause, change as little as possible and show that the fix holds.
+## Workflow
 
-| Step | What you’ll see |
-| :--- | :--- |
-| **Set the goal** | Pin “Send one receipt per order” above the session. The current step stays visible as the agent works. |
-| **Inspect the plan** | Ask the agent to trace the retry path. In Plan mode, it can investigate while your files stay untouched. |
-| **Review the change** | Inspect the proposed edits, approve the ones you want and see which tests ran. |
-| **Pick up tomorrow** | A short brief brings back the last decision, the test result and the next unresolved question. |
+| | In the terminal | What you can do today |
+| :---: | :--- | :--- |
+| ![](docs/brand/readme/session.svg) | **Live sessions** | Pin a goal, follow the response as it streams and cancel a turn when you have what you need. |
+| ![](docs/brand/readme/branch.svg) | **Conversation branches** | Fork a conversation at an earlier answer to compare approaches without losing the original thread. |
+| ![](docs/brand/readme/park.svg) | **Parking Lot** | Capture a separate task for later without interrupting the current session. |
+| ![](docs/brand/readme/shield.svg) | **Approval controls** | Choose when the agent should ask permission. Review recorded actions in the local audit log. |
 
-Spotted a second bug halfway through? Drop it in the **Parking Lot**. It stays with the project without sending the agent off on a different task.
+### One bug, two approaches
+
+A request times out and a customer gets two receipts. You suspect a retry, but a teammate thinks the job queue delivered the same event twice.
+
+Start with the shared evidence, then **fork the session**. Explore retry behaviour in one branch and duplicate delivery in the other. Both branches keep the original context. Ask a side question without adding it to either history. Rewinding a conversation leaves your project files alone.
 
 ## Model support
 
-BitBastard connects to the software that runs your models. The goal is to let you keep your existing setup when you switch coding tools.
+Use a local model without a cloud subscription. If you opt into Ollama Cloud, BitBastard can retrieve your credentials from the operating system’s keyring.
 
-| Provider | Where it runs | Status |
+| Provider | Runs on | Availability |
 | :--- | :--- | :--- |
-| Ollama | Your machine | Model discovery and streaming implemented |
-| LM Studio | Your machine | Planned for launch |
-| llama.cpp | Your machine | Planned for launch |
-| Ollama Cloud | Remote, opt-in | Client implemented. Credential setup is in progress. |
+| **Ollama** | Your machine | Available in preview |
+| **LM Studio** | Your machine | Planned for launch |
+| **llama.cpp** | Your machine | Planned for launch |
+| **Ollama Cloud** | Remote | Available by opt-in |
 
-## Privacy and permissions
+## Privacy
 
-- **Local by default.** The background service listens on your machine. Cloud access requires explicit configuration.
-- **A choice of session history.** Keep sessions locally or use incognito mode for an in-memory session.
-- **Checks before sending.** The Ollama Cloud client screens outgoing text for common credentials and personal details. Pattern matching can miss sensitive information.
-- **A record you can inspect.** The command-line tools can verify the integrity of the local audit log.
+**Choose what persists.** Save sessions locally to return to them later, or use incognito mode to keep the session database in memory.
 
-## Release status
+**Know what leaves your machine.** Local requests stay on your machine by default. Before sending text to Ollama Cloud, BitBastard screens it for common secrets and personal details. Automated checks can miss sensitive information.
 
-**Available in the development build**
+**Inspect the record.** The terminal lets you review logged actions and check whether the audit history has been altered.
 
-Manage sessions, capture ideas, check your environment and inspect audit records from the terminal.
+## Roadmap
 
-**Next milestone**
-
-Connect the agent loop to live model responses, including approvals, cancellation and recovery after an interruption.
-
-**On the road to production**
-
-Review file changes, run project checks and restore checkpoints. Work from a full-screen terminal or a shared desktop and web workspace.
-
----
-
-**BitBastard** · Local-first coding. Stay in control.
+| Stage | What to expect |
+| :--- | :--- |
+| **Now** | Streaming conversations, session history, side questions, cancellation and hardware diagnostics. |
+| **Next** | Search a project, review edits, run checks and restore file checkpoints. Add LM Studio and llama.cpp support. |
+| **Later** | A full-screen terminal, desktop and web workspaces, project memory and a mobile companion. |

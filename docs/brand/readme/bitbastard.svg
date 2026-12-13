@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="326" viewBox="0 0 1200 326">
+<rect width="1200" height="326" rx="8" fill="#101216"/>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#42464a"/></pattern></defs>
+<path fill="url(#grid)" d="M610 0H1200V326H610Z"/>
+<g fill="none" stroke="#41464d" stroke-width="1.5">
+<path d="M576 326l178 -94 0 -30 100 -53M1000 0l-130 68 0 44 -70 37"/><path d="M608 326l178 -94 0 -30 100 -53M1032 0l-130 68 0 44 -70 37"/><path d="M640 326l178 -94 0 -30 100 -53M1064 0l-130 68 0 44 -70 37"/><path d="M672 326l178 -94 0 -30 100 -53M1096 0l-130 68 0 44 -70 37"/><path d="M704 326l178 -94 0 -30 100 -53M1128 0l-130 68 0 44 -70 37"/><path d="M736 326l178 -94 0 -30 100 -53M1160 0l-130 68 0 44 -70 37"/>
+<path d="M1200 266l-105 -55v-39l-105 -55M1200 281l-119 -62v-39l-90 -46M1200 112l-69 36 -139 -73M678 0l171 90M647 0l171 90M616 0l171 90"/></g><g transform="translate(914 205)">
+<path fill="#1a1d22" stroke="#555c66" stroke-width="2" d="M-178 -9V8L-161 24L-19 99H19L161 24L178 8V-9Z"/>
+<path fill="#25292f" stroke="#555c66" stroke-width="2" d="M-178 -9L-161 -24L-19 -99H19L161 -24L178 -9V0L161 15L19 90H-19L-161 15L-178 0Z"/>
+</g><g transform="translate(914 161)">
+<path fill="#9e5208" stroke="#f59e0b" stroke-width="2" d="M-178 -9V8L-161 24L-19 99H19L161 24L178 8V-9Z"/>
+<path fill="#ffb52e" stroke="#f59e0b" stroke-width="2" d="M-178 -9L-161 -24L-19 -99H19L161 -24L178 -9V0L161 15L19 90H-19L-161 15L-178 0Z"/>
+</g><g transform="translate(914 117)">
+<path fill="#1a1d22" stroke="#555c66" stroke-width="2" d="M-178 -9V8L-161 24L-19 99H19L161 24L178 8V-9Z"/>
+<path fill="#25292f" stroke="#555c66" stroke-width="2" d="M-178 -9L-161 -24L-19 -99H19L161 -24L178 -9V0L161 15L19 90H-19L-161 15L-178 0Z"/>
+<g transform="matrix(1 .526 -1 .526 0 -5)"><rect x="-77" y="-77" width="154" height="154" rx="12" fill="#121519" stroke="#626973" stroke-width="2"/>
+<g transform="translate(-34 -41)" fill="#ffae22"><path fill-rule="evenodd" d="M0 0H52L66 14V32L58 40L68 50V68L54 82H0V48H19V65H44L49 60V54L44 49H24V33H43L47 29V21L43 17H19V33H0Z"/></g>
+<path d="M-43 -56H-55V-38M43 56H55V38" fill="none" stroke="#ffae22" stroke-width="5"/>
+<circle cx="-84" cy="-84" r="4" fill="#9198a1"/><circle cx="-84" cy="84" r="4" fill="#9198a1"/><circle cx="84" cy="-84" r="4" fill="#9198a1"/><circle cx="84" cy="84" r="4" fill="#9198a1"/>
+</g></g>
+<g font-family="Consolas, monospace" font-size="16" font-weight="bold" letter-spacing="2.5" fill="#ffae22"><rect x="64" y="60" width="10" height="10"/><text x="86" y="71">LOCAL-FIRST AI CODING HARNESS</text></g>
+<text x="57" y="185" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="104" letter-spacing="-6" fill="#f5f4ef">BitBastard</text>
+<text x="62" y="252" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#c2c7ce">Your models. Your workflow. Your control.</text>
+</svg>
