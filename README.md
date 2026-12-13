@@ -28,34 +28,34 @@ Start with the shared evidence, then **fork the session**. Explore retry behavio
 <details open>
 <summary><strong>Available in the developer preview</strong></summary>
 
-| Feature | Capability |
-| :--- | :--- |
-| **Session management** | Pinned goals, local conversation history and resumable sessions |
-| **Live interaction** | Streaming responses and cancellation |
-| **Conversation branching** | Explore alternative approaches and rewind conversation history |
-| **Side questions** | Ask questions without adding them to the main conversation history |
-| **Parking Lot** | Capture separate tasks without interrupting the current session |
-| **Model connectivity** | Local Ollama and opt-in Ollama Cloud |
-| **Privacy controls** | Local-first operation and in-memory session storage in incognito mode |
-| **Cloud safeguards** | Credential storage through the OS keyring and screening for common sensitive information |
-| **Approval controls** | Configurable permission prompts |
-| **Audit history** | Local action records and audit integrity checks |
-| **System diagnostics** | Hardware and environment diagnostics |
+| | Feature | Capability |
+| :---: | :--- | :--- |
+| <img src="docs/brand/readme/session.svg" width="32" height="32" alt=""> | **Session management** | Pinned goals, local conversation history and resumable sessions |
+| <img src="docs/brand/readme/live.svg" width="32" height="32" alt=""> | **Live interaction** | Streaming responses and cancellation |
+| <img src="docs/brand/readme/branch.svg" width="32" height="32" alt=""> | **Conversation branching** | Explore alternative approaches and rewind conversation history |
+| <img src="docs/brand/readme/question.svg" width="32" height="32" alt=""> | **Side questions** | Ask questions without adding them to the main conversation history |
+| <img src="docs/brand/readme/park.svg" width="32" height="32" alt=""> | **Parking Lot** | Capture separate tasks without interrupting the current session |
+| <img src="docs/brand/readme/connect.svg" width="32" height="32" alt=""> | **Model connectivity** | Local Ollama and opt-in Ollama Cloud |
+| <img src="docs/brand/readme/privacy.svg" width="32" height="32" alt=""> | **Privacy controls** | Local-first operation and in-memory session storage in incognito mode |
+| <img src="docs/brand/readme/cloud.svg" width="32" height="32" alt=""> | **Cloud safeguards** | Credential storage through the OS keyring and screening for common sensitive information |
+| <img src="docs/brand/readme/shield.svg" width="32" height="32" alt=""> | **Approval controls** | Configurable permission prompts |
+| <img src="docs/brand/readme/audit.svg" width="32" height="32" alt=""> | **Audit history** | Local action records and audit integrity checks |
+| <img src="docs/brand/readme/diagnostics.svg" width="32" height="32" alt=""> | **System diagnostics** | Hardware and environment diagnostics |
 
 </details>
 
 <details>
 <summary><strong>Planned features</strong></summary>
 
-| Feature | Status |
-| :--- | :--- |
-| Project search and file editing | In development |
-| Command execution and checks | In development |
-| File checkpoints and restoration | Planned |
-| LM Studio and llama.cpp | Planned for launch |
-| Full-screen terminal interface | Planned |
-| Persistent project memory | Planned |
-| Desktop, web and mobile interfaces | Planned |
+| | Feature | Status |
+| :---: | :--- | :--- |
+| <img src="docs/brand/readme/search.svg" width="32" height="32" alt=""> | Project search and file editing | In development |
+| <img src="docs/brand/readme/checks.svg" width="32" height="32" alt=""> | Command execution and checks | In development |
+| <img src="docs/brand/readme/restore.svg" width="32" height="32" alt=""> | File checkpoints and restoration | Planned |
+| <img src="docs/brand/readme/engine.svg" width="32" height="32" alt=""> | LM Studio and llama.cpp | Planned for launch |
+| <img src="docs/brand/readme/terminal.svg" width="32" height="32" alt=""> | Full-screen terminal interface | Planned |
+| <img src="docs/brand/readme/memory.svg" width="32" height="32" alt=""> | Persistent project memory | Planned |
+| <img src="docs/brand/readme/devices.svg" width="32" height="32" alt=""> | Desktop, web and mobile interfaces | Planned |
 
 </details>
 
