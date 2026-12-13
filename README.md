@@ -1,6 +1,6 @@
 ![BitBastard — Local-first AI coding harness. Your models. Your workflow. Your control.](docs/brand/readme/bitbastard.svg)
 
-[Workflow](#workflow) · [Model support](#model-support) · [Privacy](#privacy) · [Roadmap](#roadmap)
+[Workflow](#workflow) · [Features](#features) · [Model support](#model-support) · [Privacy](#privacy) · [Roadmap](#roadmap)
 
 ## Keep your place as you code
 
@@ -22,6 +22,42 @@ BitBastard connects your terminal to a coding model running on your machine. Giv
 A request times out and a customer gets two receipts. You suspect a retry, but a teammate thinks the job queue delivered the same event twice.
 
 Start with the shared evidence, then **fork the session**. Explore retry behaviour in one branch and duplicate delivery in the other. Both branches keep the original context. Ask a side question without adding it to either history. Rewinding a conversation leaves your project files alone.
+
+## Features
+
+<details open>
+<summary><strong>Available in the developer preview</strong></summary>
+
+| Feature | Capability |
+| :--- | :--- |
+| **Session management** | Pinned goals, local conversation history and resumable sessions |
+| **Live interaction** | Streaming responses and cancellation |
+| **Conversation branching** | Explore alternative approaches and rewind conversation history |
+| **Side questions** | Ask questions without adding them to the main conversation history |
+| **Parking Lot** | Capture separate tasks without interrupting the current session |
+| **Model connectivity** | Local Ollama and opt-in Ollama Cloud |
+| **Privacy controls** | Local-first operation and in-memory session storage in incognito mode |
+| **Cloud safeguards** | Credential storage through the OS keyring and screening for common sensitive information |
+| **Approval controls** | Configurable permission prompts |
+| **Audit history** | Local action records and audit integrity checks |
+| **System diagnostics** | Hardware and environment diagnostics |
+
+</details>
+
+<details>
+<summary><strong>Planned features</strong></summary>
+
+| Feature | Status |
+| :--- | :--- |
+| Project search and file editing | In development |
+| Command execution and checks | In development |
+| File checkpoints and restoration | Planned |
+| LM Studio and llama.cpp | Planned for launch |
+| Full-screen terminal interface | Planned |
+| Persistent project memory | Planned |
+| Desktop, web and mobile interfaces | Planned |
+
+</details>
 
 ## Model support
 
