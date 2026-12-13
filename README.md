@@ -1,121 +1,101 @@
-![BitBastard — Local-first AI coding harness. Your models. Your workflow. Your control.](docs/brand/readme/bitbastard.svg)
+![BitBastard — Your models. Your workflow. Your control.](docs/brand/readme/bitbastard.svg)
 
 <p align="center">
-  <a href="#bb-workflow">Workflow</a> &nbsp; · &nbsp; <a href="#bb-comparison">Comparison</a> &nbsp; · &nbsp; <a href="#bb-features">Features</a> &nbsp; · &nbsp; <a href="#bb-models">Models</a> &nbsp; · &nbsp; <a href="#bb-privacy">Privacy</a> &nbsp; · &nbsp; <a href="#bb-roadmap">Roadmap</a>
+  <a href="#bb-workflow">How it works</a> &nbsp; · &nbsp; <a href="#bb-features">Features</a> &nbsp; · &nbsp; <a href="#bb-comparison">Why BitBastard?</a> &nbsp; · &nbsp; <a href="#bb-models">AI models</a> &nbsp; · &nbsp; <a href="#bb-privacy">Privacy</a> &nbsp; · &nbsp; <a href="#bb-roadmap">What's next</a>
 </p>
 
-# Fork the conversation. Keep the goal.
+# Your AI. Your way.
 
-**BitBastard is a local-first AI coding harness for your terminal.** Run a model through Ollama, explore competing ideas from the same starting point and keep a record of what the agent did. No cloud subscription required for local use.
+**BitBastard is an AI coding assistant that helps you stay organised, explore ideas and keep control of your work.**
 
-> **Developer preview** · Live conversations, approvals and session history work today. Project search, file edits and command execution are still in development.
+Use your own AI model on your computer. Try different solutions without losing your progress. Save new ideas for later instead of getting distracted.
+
+No cloud subscription is required when using a local model.
+
+> **Early preview:** You can chat with AI, save conversations and explore different ideas today. Automatic file editing and running commands are still being developed.
 
 <a name="bb-workflow"></a>
 
-## <img src="docs/brand/readme/goal.svg" alt="" width="32" height="32" align="absmiddle"> Workflow
+## <img src="docs/brand/readme/goal.svg" alt="" width="32" height="32" align="absmiddle"> How it works
 
-### One bug. Two suspects. No starting over.
+Imagine you're fixing a bug and have two ideas about what's causing it. Instead of starting a new chat, split the conversation into two paths and explore both.
 
-A customer gets two receipts for one order. You suspect a retry. Your teammate suspects the queue delivered the same event twice. Put the evidence in one session and **branch at the point where you disagree**.
+![Explore two solutions from the same goal, and save unrelated ideas in the Parking Lot.](docs/brand/readme/workflow.svg)
 
-![A pinned goal to stop duplicate emails branches into checking retry logic and tracing queue delivery. A separate idea to improve logging goes into the Parking Lot.](docs/brand/readme/workflow.svg)
-
-| | When you want to… | Use |
-| :---: | :--- | :--- |
-| <img src="docs/brand/readme/branch.svg" alt="" width="30" height="30" align="absmiddle"> | Explore a different theory | **Fork** from an earlier answer. Both paths keep the evidence you started with. |
-| <img src="docs/brand/readme/question.svg" alt="" width="30" height="30" align="absmiddle"> | Clarify a detail | **Side questions** keep a quick detour out of the main conversation history. |
-| <img src="docs/brand/readme/park.svg" alt="" width="30" height="30" align="absmiddle"> | Save an unrelated task | **Parking Lot** captures the idea without steering the model away from the bug. |
-| <img src="docs/brand/readme/restore.svg" alt="" width="30" height="30" align="absmiddle"> | Back out of a dead end | **Rewind** the conversation. Your project files stay untouched. |
-
-<a name="bb-comparison"></a>
-
-## <img src="docs/brand/readme/compare.svg" alt="" width="32" height="32" align="absmiddle"> Comparison
-
-### Where BitBastard stands out
-
-**A direct path to your local model, a separate place for unfinished ideas and an audit log you can verify yourself.** All three live in the same terminal workflow.
-
-| | Harness | What it offers | The BitBastard difference |
-| :---: | :--- | :--- | :--- |
-| <img src="docs/brand/readme/local.svg" alt="" width="30" height="30" align="absmiddle"> | **[Cursor](https://cursor.com/data-use)** | Cursor routes AI requests through its backend for final prompt assembly, even with your own API key. | With local Ollama, prompts go straight to the model server on your machine. |
-| <img src="docs/brand/readme/branch.svg" alt="" width="30" height="30" align="absmiddle"> | **[Claude Code](https://code.claude.com/docs/en/how-claude-code-works)** | You can fork sessions and ask [side questions](https://code.claude.com/docs/en/interactive-mode) outside the main history. | BitBastard pairs both with a Parking Lot for work you want to save without asking the model anything. |
-| <img src="docs/brand/readme/audit.svg" alt="" width="30" height="30" align="absmiddle"> | **[Codex CLI](https://developers.openai.com/codex/cli/reference/)** | Local model options include Ollama and LM Studio. | BitBastard pairs local Ollama sessions with a built-in integrity check for its audit log. LM Studio support is still ahead. |
-| <img src="docs/brand/readme/models.svg" alt="" width="30" height="30" align="absmiddle"> | **[OpenCode](https://opencode.ai/docs/models/)** | Automatically discovers local models from Ollama, LM Studio and vLLM. | BitBastard supports fewer providers today. Its terminal includes hardware diagnostics and a choice of saved or in-memory sessions. |
-
-*Harness names link to official documentation. The table highlights selected workflows. Other tools may share these features.*
+1. Start a conversation and set a goal.
+2. Ask your AI for help.
+3. Explore a different idea without losing your original conversation.
+4. Return to your main task whenever you're ready.
 
 <a name="bb-features"></a>
 
-## <img src="docs/brand/readme/catalogue.svg" alt="" width="32" height="32" align="absmiddle"> Features
+## <img src="docs/brand/readme/catalogue.svg" alt="" width="32" height="32" align="absmiddle"> What can it do?
 
-<details>
-<summary><strong>Explore all 11 preview features</strong></summary>
-
-| | Feature | Capability |
+| | Feature | Why it helps |
 | :---: | :--- | :--- |
-| <img src="docs/brand/readme/session.svg" width="32" height="32" alt=""> | **Session management** | Pinned goals, local conversation history and resumable sessions |
-| <img src="docs/brand/readme/live.svg" width="32" height="32" alt=""> | **Live interaction** | Streaming responses and cancellation |
-| <img src="docs/brand/readme/branch.svg" width="32" height="32" alt=""> | **Conversation branching** | Explore alternative approaches and rewind conversation history |
-| <img src="docs/brand/readme/question.svg" width="32" height="32" alt=""> | **Side questions** | Ask questions without adding them to the main conversation history |
-| <img src="docs/brand/readme/park.svg" width="32" height="32" alt=""> | **Parking Lot** | Capture separate tasks without interrupting the current session |
-| <img src="docs/brand/readme/connect.svg" width="32" height="32" alt=""> | **Model connectivity** | Local Ollama and opt-in Ollama Cloud |
-| <img src="docs/brand/readme/privacy.svg" width="32" height="32" alt=""> | **Privacy controls** | Local-first operation and in-memory session storage in incognito mode |
-| <img src="docs/brand/readme/cloud.svg" width="32" height="32" alt=""> | **Cloud safeguards** | Credential storage through the OS keyring and screening for common sensitive information |
-| <img src="docs/brand/readme/shield.svg" width="32" height="32" alt=""> | **Approval controls** | Configurable permission prompts |
-| <img src="docs/brand/readme/audit.svg" width="32" height="32" alt=""> | **Audit history** | Local action records and audit integrity checks |
-| <img src="docs/brand/readme/diagnostics.svg" width="32" height="32" alt=""> | **System diagnostics** | Hardware and environment diagnostics |
+| <img src="docs/brand/readme/session.svg" alt="" width="30" height="30" align="absmiddle"> | **Pick up where you left off** | Save conversations and keep your goal in sight. |
+| <img src="docs/brand/readme/live.svg" alt="" width="30" height="30" align="absmiddle"> | **Chat in real time** | Watch answers appear as they're written and stop them whenever you want. |
+| <img src="docs/brand/readme/branch.svg" alt="" width="30" height="30" align="absmiddle"> | **Explore different ideas** | Split a chat into separate paths or return to an earlier answer. |
+| <img src="docs/brand/readme/question.svg" alt="" width="30" height="30" align="absmiddle"> | **Ask a quick question** | Get an answer without cluttering your main chat. |
+| <img src="docs/brand/readme/park.svg" alt="" width="30" height="30" align="absmiddle"> | **Save ideas for later** | Put unrelated tasks in the Parking Lot and stay focused. |
+| <img src="docs/brand/readme/connect.svg" alt="" width="30" height="30" align="absmiddle"> | **Use your own AI** | Connect to a model on your computer, or choose Ollama Cloud. |
+| <img src="docs/brand/readme/privacy.svg" alt="" width="30" height="30" align="absmiddle"> | **Chat privately** | Save chats locally or use incognito mode to keep the chat database in memory. |
+| <img src="docs/brand/readme/cloud.svg" alt="" width="30" height="30" align="absmiddle"> | **Protect sensitive information** | Screen outgoing cloud messages for common secrets and store credentials securely through your operating system. |
+| <img src="docs/brand/readme/shield.svg" alt="" width="30" height="30" align="absmiddle"> | **Stay in charge** | Choose when the AI needs your permission. |
+| <img src="docs/brand/readme/audit.svg" alt="" width="30" height="30" align="absmiddle"> | **See what happened** | Review recorded actions and check whether the activity history has been altered. |
+| <img src="docs/brand/readme/diagnostics.svg" alt="" width="30" height="30" align="absmiddle"> | **Check your computer** | View hardware and system information. |
 
-</details>
+<a name="bb-comparison"></a>
 
-<details>
-<summary><strong>Explore 7 planned features</strong></summary>
+## <img src="docs/brand/readme/compare.svg" alt="" width="32" height="32" align="absmiddle"> Why BitBastard?
 
-| | Feature | Status |
+Most AI coding assistants help you write code. BitBastard also focuses on helping you manage your thoughts, keep track of ideas and stay in control of your conversations.
+
+| | Other AI coding tools | What BitBastard focuses on |
 | :---: | :--- | :--- |
-| <img src="docs/brand/readme/search.svg" width="32" height="32" alt=""> | Project search and file editing | In development |
-| <img src="docs/brand/readme/checks.svg" width="32" height="32" alt=""> | Command execution and checks | In development |
-| <img src="docs/brand/readme/restore.svg" width="32" height="32" alt=""> | File checkpoints and restoration | Planned |
-| <img src="docs/brand/readme/engine.svg" width="32" height="32" alt=""> | LM Studio and llama.cpp | Planned for launch |
-| <img src="docs/brand/readme/terminal.svg" width="32" height="32" alt=""> | Full-screen terminal interface | Planned |
-| <img src="docs/brand/readme/memory.svg" width="32" height="32" alt=""> | Persistent project memory | Planned |
-| <img src="docs/brand/readme/devices.svg" width="32" height="32" alt=""> | Desktop, web and mobile interfaces | Planned |
+| <img src="docs/brand/readme/local.svg" alt="" width="30" height="30" align="absmiddle"> | [Cursor](https://cursor.com/data-use) | Connect directly to your local Ollama server. |
+| <img src="docs/brand/readme/branch.svg" alt="" width="30" height="30" align="absmiddle"> | [Claude Code](https://code.claude.com/docs/en/how-claude-code-works) | Combine conversation branching and quick questions with a dedicated Parking Lot. |
+| <img src="docs/brand/readme/audit.svg" alt="" width="30" height="30" align="absmiddle"> | [Codex CLI](https://developers.openai.com/codex/cli/reference/) | Pair local AI chats with an activity history you can check for changes. |
+| <img src="docs/brand/readme/models.svg" alt="" width="30" height="30" align="absmiddle"> | [OpenCode](https://opencode.ai/docs/models/) | Offer saved or temporary chats alongside computer diagnostics. |
 
-</details>
+*Other assistants may offer similar features. BitBastard is still early in development and currently supports fewer model providers than some alternatives.*
 
 <a name="bb-models"></a>
 
-## <img src="docs/brand/readme/models.svg" alt="" width="32" height="32" align="absmiddle"> Models
+## <img src="docs/brand/readme/models.svg" alt="" width="32" height="32" align="absmiddle"> Choose your AI
 
-**Bring the model you already run.** Your inference app handles model downloads, loading and GPU allocation. BitBastard handles the conversation, permissions and session history.
+BitBastard connects to other apps that run AI models. Those apps handle downloading models and using your computer's hardware. BitBastard handles the conversation.
 
-| | Provider | Connection | Availability |
-| :---: | :--- | :--- | :--- |
-| <img src="docs/brand/readme/local.svg" alt="" width="30" height="30" align="absmiddle"> | **Ollama** | Local server | Developer preview |
-| <img src="docs/brand/readme/studio.svg" alt="" width="30" height="30" align="absmiddle"> | **LM Studio** | Local server | Planned for launch |
-| <img src="docs/brand/readme/server.svg" alt="" width="30" height="30" align="absmiddle"> | **llama.cpp** | Local server | Planned for launch |
-| <img src="docs/brand/readme/remote.svg" alt="" width="30" height="30" align="absmiddle"> | **Ollama Cloud** | Remote | Opt-in preview |
+| | AI provider | Availability |
+| :---: | :--- | :--- |
+| <img src="docs/brand/readme/local.svg" alt="" width="30" height="30" align="absmiddle"> | **Ollama** — runs on your computer | Available in preview |
+| <img src="docs/brand/readme/studio.svg" alt="" width="30" height="30" align="absmiddle"> | **LM Studio** — runs on your computer | Coming |
+| <img src="docs/brand/readme/server.svg" alt="" width="30" height="30" align="absmiddle"> | **llama.cpp** — runs on your computer | Coming |
+| <img src="docs/brand/readme/remote.svg" alt="" width="30" height="30" align="absmiddle"> | **Ollama Cloud** — runs online | Optional preview |
 
 <a name="bb-privacy"></a>
 
-## <img src="docs/brand/readme/fingerprint.svg" alt="" width="32" height="32" align="absmiddle"> Privacy and control
+## <img src="docs/brand/readme/fingerprint.svg" alt="" width="32" height="32" align="absmiddle"> Your privacy. Your choice.
 
-| | Your choice | What happens |
-| :---: | :--- | :--- |
-| <img src="docs/brand/readme/privacy.svg" alt="" width="30" height="30" align="absmiddle"> | **Keep it local** | Use the local model server and save your sessions on your machine. Incognito mode keeps the session database in memory. |
-| <img src="docs/brand/readme/cloud.svg" alt="" width="30" height="30" align="absmiddle"> | **Connect to the cloud** | BitBastard can retrieve your key from the OS keyring. It screens outbound cloud text for common secrets and personal details. Automated checks can miss sensitive information. |
-| <img src="docs/brand/readme/shield.svg" alt="" width="30" height="30" align="absmiddle"> | **Set boundaries** | Choose when the agent asks for approval. Cancel a running response from the terminal. |
-| <img src="docs/brand/readme/audit.svg" alt="" width="30" height="30" align="absmiddle"> | **Verify the record** | Inspect recorded actions and check the links between audit entries for signs of tampering. |
+- **Local AI:** Your AI requests stay on your computer when connected to a local model server.
+- **Incognito:** Keep the session database in memory instead of saving it to disk.
+- **Cloud AI:** Optional. Messages sent to cloud models leave your computer. Sensitive-information checks help, but can miss things.
+- **Control:** Choose approval settings and review recorded activity.
 
 <a name="bb-roadmap"></a>
 
-## <img src="docs/brand/readme/route.svg" alt="" width="32" height="32" align="absmiddle"> Roadmap
+## <img src="docs/brand/readme/route.svg" alt="" width="32" height="32" align="absmiddle"> What's coming next?
 
-| | Milestone | What it brings |
+| | Upcoming feature | What it means for you |
 | :---: | :--- | :--- |
-| <img src="docs/brand/readme/session.svg" alt="" width="30" height="30" align="absmiddle"> | **Now** | Streaming conversations, branching, cancellation, side questions and approval prompts. |
-| <img src="docs/brand/readme/checks.svg" alt="" width="30" height="30" align="absmiddle"> | **Next** | Search a project, review edits, run checks and restore file checkpoints. |
-| <img src="docs/brand/readme/devices.svg" alt="" width="30" height="30" align="absmiddle"> | **Beyond the CLI** | A full-screen terminal, desktop and web workspaces, project memory and a mobile companion. |
+| <img src="docs/brand/readme/search.svg" alt="" width="30" height="30" align="absmiddle"> | **Project search and editing** | Let AI find and work on your project files. |
+| <img src="docs/brand/readme/checks.svg" alt="" width="30" height="30" align="absmiddle"> | **Run commands and checks** | Let AI run tools and check its work. |
+| <img src="docs/brand/readme/restore.svg" alt="" width="30" height="30" align="absmiddle"> | **File recovery** | Return files to an earlier saved checkpoint. |
+| <img src="docs/brand/readme/engine.svg" alt="" width="30" height="30" align="absmiddle"> | **More AI connections** | Connect to LM Studio and llama.cpp. |
+| <img src="docs/brand/readme/terminal.svg" alt="" width="30" height="30" align="absmiddle"> | **Better terminal experience** | Use a full-screen interface. |
+| <img src="docs/brand/readme/memory.svg" alt="" width="30" height="30" align="absmiddle"> | **Project memory** | Help AI remember important project information. |
+| <img src="docs/brand/readme/devices.svg" alt="" width="30" height="30" align="absmiddle"> | **More ways to use BitBastard** | Desktop, web and mobile interfaces. |
 
 ---
 
-<p align="center"><strong>BitBastard</strong> &nbsp; · &nbsp; Local-first coding. Stay in control.</p>
+<p align="center"><strong>BitBastard</strong> &nbsp; · &nbsp; Less distraction. More control.</p>
