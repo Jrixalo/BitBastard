@@ -2,24 +2,24 @@
 <rect width="1200" height="322" rx="4" fill="#101216"/>
 <defs><pattern id="dot" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#343a43"/></pattern></defs>
 <rect width="1200" height="322" fill="url(#dot)"/>
-<path d="M356 161H414L458 85H499M414 161L458 237H499" stroke="#ffae22" stroke-width="3" fill="none"/>
-<circle cx="414" cy="161" r="7" fill="#ffae22"/>
+<path d="M356 161H414L458 85H499M414 161L458 237H499" stroke="#FFAE22" stroke-width="3" fill="none"/>
+<circle cx="414" cy="161" r="7" fill="#FFAE22"/>
 <path d="M887 36V286" stroke="#52565e" stroke-width="2" stroke-dasharray="5 7"/>
 <g transform="translate(32 113)"><rect width="332" height="96" rx="4" fill="#191d23" stroke="#41464d"/><g transform="translate(14 24)">
-<path fill="#171b21" d="M0 8 8 0H48V40L40 48H0Z"/>
-<path d="M34 23a12 12 0 1 1-10-11M29 24a6 6 0 1 1-6-6m-1 6L34 12m-5 5v-5l6-5v6h6l-6 5z" fill="none" stroke="#ffae22" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-</g><text x="75" y="36" fill="#ffae22" font-family="Consolas, monospace" font-weight="bold" font-size="16" letter-spacing="1.7">PINNED GOAL</text><text x="75" y="69" fill="#f5f4ef" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="23" letter-spacing="-0.6">Stop duplicate emails</text></g>
+<path fill="#191D23" d="M0 8 8 0H48V40L40 48H0Z"/>
+<path d="M34 23a12 12 0 1 1-10-11M29 24a6 6 0 1 1-6-6m-1 6L34 12m-5 5v-5l6-5v6h6l-6 5z" fill="none" stroke="#FFAE22" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="75" y="36" fill="#FFAE22" font-family="Consolas, monospace" font-weight="bold" font-size="16" letter-spacing="1.7">PINNED GOAL</text><text x="75" y="69" fill="#F5F4EF" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="23" letter-spacing="-0.6">Stop duplicate emails</text></g>
 <g transform="translate(493 37)"><rect width="355" height="96" rx="4" fill="#191d23" stroke="#41464d"/><g transform="translate(14 24)">
-<path fill="#171b21" d="M0 8 8 0H48V40L40 48H0Z"/><path d="M15 17v14m0-3c0-7 17-2 17-11 M15 10a3.5 3.5 0 1 0 .01 0M15 31a3.5 3.5 0 1 0 .01 0M32 10a3.5 3.5 0 1 0 .01 0" fill="none" stroke="#ffae22" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-</g><text x="75" y="36" fill="#ffae22" font-family="Consolas, monospace" font-weight="bold" font-size="16" letter-spacing="1.7">BRANCH 01</text><text x="75" y="69" fill="#f5f4ef" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="23" letter-spacing="-0.6">Check retry logic</text></g>
+<path fill="#191D23" d="M0 8 8 0H48V40L40 48H0Z"/><path d="M15 17v14m0-3c0-7 17-2 17-11 M15 10a3.5 3.5 0 1 0 .01 0M15 31a3.5 3.5 0 1 0 .01 0M32 10a3.5 3.5 0 1 0 .01 0" fill="none" stroke="#FFAE22" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="75" y="36" fill="#FFAE22" font-family="Consolas, monospace" font-weight="bold" font-size="16" letter-spacing="1.7">BRANCH 01</text><text x="75" y="69" fill="#F5F4EF" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="23" letter-spacing="-0.6">Check retry logic</text></g>
 <g transform="translate(493 189)"><rect width="355" height="96" rx="4" fill="#191d23" stroke="#41464d"/><g transform="translate(14 24)">
-<path fill="#171b21" d="M0 8 8 0H48V40L40 48H0Z"/><path d="M15 17v14m0-3c0-7 17-2 17-11 M15 10a3.5 3.5 0 1 0 .01 0M15 31a3.5 3.5 0 1 0 .01 0M32 10a3.5 3.5 0 1 0 .01 0" fill="none" stroke="#ffae22" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-</g><text x="75" y="36" fill="#ffae22" font-family="Consolas, monospace" font-weight="bold" font-size="16" letter-spacing="1.7">BRANCH 02</text><text x="75" y="69" fill="#f5f4ef" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="23" letter-spacing="-0.6">Trace queue delivery</text></g>
+<path fill="#191D23" d="M0 8 8 0H48V40L40 48H0Z"/><path d="M15 17v14m0-3c0-7 17-2 17-11 M15 10a3.5 3.5 0 1 0 .01 0M15 31a3.5 3.5 0 1 0 .01 0M32 10a3.5 3.5 0 1 0 .01 0" fill="none" stroke="#FFAE22" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="75" y="36" fill="#FFAE22" font-family="Consolas, monospace" font-weight="bold" font-size="16" letter-spacing="1.7">BRANCH 02</text><text x="75" y="69" fill="#F5F4EF" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="23" letter-spacing="-0.6">Trace queue delivery</text></g>
 <g transform="translate(924 50)">
-<path fill="#171b21" d="M0 8 8 0H48V40L40 48H0Z"/><path d="M14 11h20v26l-10-7-10 7zM20 20h8m-4-4v8" fill="none" stroke="#ffae22" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill="#191D23" d="M0 8 8 0H48V40L40 48H0Z"/><path d="M14 11h20v26l-10-7-10 7zM20 20h8m-4-4v8" fill="none" stroke="#FFAE22" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="983" y="80" fill="#ffae22" font-family="Consolas, monospace" font-weight="bold" font-size="17" letter-spacing="1.7">PARKING LOT</text>
-<text x="930" y="153" fill="#f5f4ef" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="25" letter-spacing="-0.6">Improve logging</text>
+<text x="983" y="80" fill="#FFAE22" font-family="Consolas, monospace" font-weight="bold" font-size="17" letter-spacing="1.7">PARKING LOT</text>
+<text x="930" y="153" fill="#F5F4EF" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="25" letter-spacing="-0.6">Improve logging</text>
 <text x="930" y="193" fill="#aeb7c5" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" letter-spacing="-0.6">Saved for later</text>
 <path d="M930 223H1162" stroke="#41464d"/>
 <text x="930" y="260" fill="#aeb7c5" font-family="Consolas, monospace" font-weight="bold" font-size="15" letter-spacing="1.7">OUTSIDE THE CHAT</text>

@@ -1,0 +1,35 @@
+{
+  "theme": "bit",
+  "dark": {
+    "canvas": "#101216",
+    "surface": "#191D23",
+    "ink": "#F5F4EF",
+    "accent": "#FFAE22",
+    "on-accent": "#101014",
+    "raised": "#24282E",
+    "muted": "#BCBCBA",
+    "border": "#474A4E",
+    "outline": "#8B8D8D",
+    "soft": "#302C23",
+    "success": "#79DFAC",
+    "danger": "#FFA2AB",
+    "warning": "#F9C86B",
+    "info": "#9DCAFF"
+  },
+  "light": {
+    "canvas": "#FAF7F4",
+    "surface": "#FFFFFF",
+    "ink": "#101216",
+    "accent": "#8F5000",
+    "on-accent": "#FFFFFF",
+    "raised": "#F3F3F3",
+    "muted": "#4E5053",
+    "border": "#CDCDCE",
+    "outline": "#838486",
+    "soft": "#F4EEE6",
+    "success": "#126642",
+    "danger": "#AD1C37",
+    "warning": "#815000",
+    "info": "#14559D"
+  }
+}
